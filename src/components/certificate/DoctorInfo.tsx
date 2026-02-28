@@ -1,11 +1,14 @@
+
 import React from 'react';
 import { Stethoscope, UserRound } from 'lucide-react';
+import Image from 'next/image';
 
 interface DoctorInfoProps {
   data: {
     name: string;
     specialization: string;
     sip: string;
+    avatarUrl?: string;
   };
 }
 
@@ -16,13 +19,23 @@ export function DoctorInfo({ data }: DoctorInfoProps) {
         <Stethoscope className="w-4 h-4" /> Konsultasi Dengan
       </h3>
       <div className="flex items-center gap-4 border-l-4 border-halodoc-red pl-4">
-        <div className="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center flex-shrink-0">
-          <UserRound className="text-gray-400 w-6 h-6" />
+        <div className="relative w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center flex-shrink-0 overflow-hidden border border-gray-200">
+          {data.avatarUrl ? (
+            <Image 
+              src={data.avatarUrl} 
+              alt={data.name}
+              fill
+              className="object-cover"
+              data-ai-hint="doctor male"
+            />
+          ) : (
+            <UserRound className="text-gray-400 w-8 h-8" />
+          )}
         </div>
         <div>
-          <p className="font-bold text-gray-900">{data.name}</p>
+          <p className="font-bold text-gray-900 leading-tight">{data.name}</p>
           <p className="text-sm text-gray-600">{data.specialization}</p>
-          <p className="text-[10px] text-gray-400 mt-1 font-mono break-all">{data.sip}</p>
+          <p className="text-[10px] text-gray-400 mt-1 font-mono break-all leading-tight">{data.sip}</p>
         </div>
       </div>
     </div>

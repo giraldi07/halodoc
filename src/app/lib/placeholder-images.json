@@ -1,0 +1,11 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "dr-aditiya-avatar",
+      "description": "Foto Profil Dr. Aditiya Ronaldi",
+      "imageUrl": "https://picsum.photos/seed/dr-aditiya/200/200",
+      "imageHint": "doctor male"
+    }
+  ]
+}
