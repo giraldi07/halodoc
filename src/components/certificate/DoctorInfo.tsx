@@ -26,6 +26,7 @@ export function DoctorInfo({ data }: DoctorInfoProps) {
               alt={data.name}
               fill
               className="object-cover"
+              unoptimized
               data-ai-hint="doctor male"
             />
           ) : (

@@ -12,6 +12,7 @@ export function Header() {
           fill 
           className="object-contain object-left"
           priority
+          unoptimized
           data-ai-hint="medical logo"
         />
       </div>

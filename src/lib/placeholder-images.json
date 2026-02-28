@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "dr-aditiya-avatar",
+      "description": "Foto Profil Dr. Aditiya Ronaldi",
+      "imageUrl": "/dokter.jpeg",
+      "imageHint": "doctor male"
+    },
+    {
+      "id": "halodoc-logo",
+      "description": "Logo Halodoc",
+      "imageUrl": "/halodoc-seeklogo.svg",
+      "imageHint": "medical logo"
+    }
+  ]
 }
