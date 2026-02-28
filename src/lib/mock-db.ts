@@ -32,10 +32,10 @@ export const certificates: Record<string, MedicalCertificate> = {
       age: 25,
     },
     note: {
-      issuedDate: '28 Februari 2026',
+      issuedDate: '26 Februari 2026',
       diagnosis: 'Demam / Peningkatan Suhu tubuh yang dapat disebabkan oleh infeksi maupun non infeksi. Diagnosa tersebut diberikan atas gejala yang dijelaskan pasien pada saat konsultasi.',
-      startDate: '28 Februari 2026',
-      endDate: '28 Februari 2026',
+      startDate: '26 Februari 2026',
+      endDate: '27 Februari 2026',
     },
     doctor: {
       name: 'Dr. Aditiya Ronaldi M.K.M',
