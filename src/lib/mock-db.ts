@@ -41,7 +41,7 @@ export const certificates: Record<string, MedicalCertificate> = {
       name: 'Dr. Aditiya Ronaldi M.K.M',
       specialization: 'General Practitioner (Dokter Umum)',
       sip: '446-DGT-1700745345-15.17.04.1003-DPMPTSP-SIPD-2023',
-      avatarUrl: 'https://picsum.photos/seed/dr-aditiya/200/200',
+      avatarUrl: '/dokter.jpeg',
     },
     status: 'verified',
   },
